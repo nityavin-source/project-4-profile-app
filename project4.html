@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Personal Profile Application</h1>
+    <p>Enter your information and click Submit.</p>
+
+    <h2>User Information Form</h2>
+
+    <form id="profileForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" placeholder="Enter your age"><br><br>
+
+        <label for="city">City:</label><br>
+        <input type="text" id="city" placeholder="Enter your city"><br><br>
+
+        <button type="submit" id="submitBtn">Submit</button>
+        <button type="reset">Clear</button>
+
+        <p id="message"></p>
+    </form>
+
+    <h2>Profile Output</h2>
+    <div id="profileList"></div>
+
+    <h2>Extra Profile Fact</h2>
+    <div id="apiOutput">Loading random fact...</div>
+
+    <script src="app4.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+body {
+	font-family: Verdana, sans-serif;
+	background-color: #000000;
+	color: #E5B1F2;
+	text-align: center;
+	padding: 25px;
+}
+
+h1 { 
+	color: #CC9EE8;
+}
+
+h2 {
+	color: #CC9EE8;
+	margin-top: 25px;
+}
+
+p {
+	color: #E5B1F2;
+}
+
+form {
+	display: inline-block;
+	text-align: left;
+	background-color: rgba(153, 49, 214, 0.15);
+	border: 2px solid #9931D6;
+	border-radius: 12px;
+	padding: 18px 20px;
+}
+
+label {
+	font-size: 18px;
+	font-weight: bold;
+}
+
+input {
+	width: 280px;
+	padding: 8px;
+	border: 1px solid #CC9EE8;
+	border-radius: 8px;
+	background-color: rgba(0, 0, 0, 0.35);
+	color: #E5B1F2;
+	font-size: 16px;
+}
+
+button {
+	padding: 8px 14px;
+	border-radius: 8px;
+	border: none;
+	font-weight: bold;
+	cursor: pointer;
+	font-size: 16px;
+}
+
+#submitBtn {
+	background-color: #CC9EE8;
+	color: #000000;
+}
+
+#submitBtn:hover {
+	background-color: #9931D6;
+	color: #E5B1F2;
+}
+
+button[type="reset"] {
+	background-color: #8300A3;
+	color: #E5B1F2;
+	margin-left: 8px;
+}
+
+button[type="reset"]:hover {
+	background-color: #9931D6;
+}
+
+#message {
+	margin-top: 12px;
+	font-weight: bold;
+	text-align: center;
+}
+
+#profileList {
+	margin-top: 20px;
+}
+
+.profile-card {
+	background-color: rgba(153, 49, 214, 0.15);
+	border: 2px solid #9931D6;
+	border-radius: 12px;
+	padding: 15px;
+	margin: 15px auto;
+	width: 320px;
+	text-align: left;
+	color: #E5B1F2;
+}
+
+.profile-card h3 {
+	margin-top: 0;
+	color: #CC9EE8;
+	text-align: center;
+}
+
+.profile-card p {
+	margin: 8px 0;
+}
+
+.removeBtn {
+	background-color: #CC9EE8;
+	color: #000000;
+	margin-top: 10px;
+}
+
+.removeBtn:hover {
+	background-color: #9931D6;
+	color: #E5B1F2;
+}
+
+#apiOutput {
+	background-color: rgba(153, 49, 214, 0.15);
+	border: 2px solid #9931D6;
+	border-radius: 12px;
+	padding: 15px;
+	margin: 20px auto;
+	width: 320px;
+	color: #E5B1F2;
+}
